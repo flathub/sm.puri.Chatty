@@ -148,8 +148,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/google/libphonenumber",
-                    "tag": "v9.0.33",
-                    "commit": "5178ee5b450e37a3adda9808abb09200acbae5db",
+                    "tag": "v9.0.45",
+                    "commit": "d83a966ea2ce860babec9da1693a0aa822f9f441",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
